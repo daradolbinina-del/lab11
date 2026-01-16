@@ -16,7 +16,8 @@
 6. Конец программы
    
 ### Блок-схема
-<img width="1119" height="1108" alt="image" src="https://github.com/user-attachments/assets/6738d23a-d342-467e-b357-dabb931bc019" />
+<img width="830" height="1337" alt="image" src="https://github.com/user-attachments/assets/c2b84f82-32a1-4326-9ca9-db4d77eb3fcf" />
+
 
 
 
